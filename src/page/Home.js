@@ -39,7 +39,7 @@ function Home(){
         value={search} 
         onChange={(e)=>setSearch(e.target.value)}
         onKeyDown={(e)=>e.key==="Enter" && searchSong()  }
-        className="px-4 py-2 rounded-lg bg-gray-700 text-white w-80 outline-none pr-8" />
+        />
         {search && (<button onClick={()=>{
         setSearch("")
         setSongs([])
